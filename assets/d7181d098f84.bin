@@ -1,0 +1,2 @@
+define("@widget/NAV/c/bs-_rollupPluginBabelHelpers-3dd70a3b.js",["exports"],function(n){"use strict";function e(){return e=Object.assign?Object.assign.bind():function(n){for(var e=1;e<arguments.length;e++){var i=arguments[e];for(var r in i)({}).hasOwnProperty.call(i,r)&&(n[r]=i[r])}return n},e.apply(null,arguments)}n._=e}),"undefined"!=typeof window&&(window.global=window);
+//# sourceMappingURL=bs-_rollupPluginBabelHelpers-3dd70a3b.js.map
